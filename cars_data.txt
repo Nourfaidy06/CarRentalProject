@@ -1,0 +1,12 @@
+Hyundai Elantra 2022 Red ABK315 500 1 1
+Toyota Corolla 2021 White XYZ101 450 1 2
+Honda Civic 2020 Black DEF202 480 0 3
+Ford Focus 2019 Blue GHI303 430 1 4
+Mazda 3 2021 Silver JKL404 460 0 5
+Nissan Sentra 2020 Gray MNO505 440 1 6
+Kia Forte 2022 Red PQR606 455 1 7
+Chevrolet Cruze 2019 Blue STU707 420 1 8
+Volkswagen Jetta 2021 White VWX808 470 1 9
+Subaru Impreza 2020 Silver YZA909 475 1 10
+BMW 320i 2022 Black BWM010 700 1 11
+Mercedes C200 2022 White MRD020 750 1 12
